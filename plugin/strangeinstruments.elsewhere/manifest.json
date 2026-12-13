@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "strangeinstruments.elsewhere",
+  "name": "Elsewhere",
+  "version": "0.1.0",
+  "author": "Strange Instruments",
+  "description": "Branch and experiment with desktop configuration, apply selectively or discard",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Elsewhere",
+    "description": "Experimental configuration environments (fork, validate, diff, apply, discard)",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "tooltip": "Elsewhere — experimental configuration environments",
+  "title": "Elsewhere",
+  "subtitle": "Another version of here: experiment first, apply selectively.",
+  "environments": "Environments",
+  "empty": "No environments yet. Fork a configuration directory below.",
+  "create": "Fork environment",
+  "namePlaceholder": "Environment name (e.g. niri-test)",
+  "pathsPlaceholder": "Directories, space-separated (e.g. ~/.config/niri)",
+  "validate": "Validate",
+  "diff": "Diff",
+  "shell": "Shell in view",
+  "preview": "Preview (nested niri)",
+  "changes": "Pending changes",
+  "noChanges": "No pending changes.",
+  "apply": "Apply selected…",
+  "confirmApply": "Confirm apply",
+  "discard": "Discard…",
+  "confirmDiscard": "Confirm discard",
+  "busy": "Working…",
+  "output": "Output",
+  "cancel": "Cancel"
+}

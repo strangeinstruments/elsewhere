@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "elsewhere"
+version = "0.1.0"
+description = "Experiment with Linux desktop configuration without modifying the live configuration"
+readme = "README.md"
+authors = [{ name = "Strange Instruments" }]
+
+[project.urls]
+Homepage = "https://github.com/strangeinstruments/elsewhere"
+Repository = "https://github.com/strangeinstruments/elsewhere"
+Issues = "https://github.com/strangeinstruments/elsewhere/issues"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["bubblewrap", "overlayfs", "niri", "hyprland", "omarchy", "sandbox"]
+
+[project.scripts]
+elsewhere = "elsewhere:main"
+
+[tool.setuptools]
+py-modules = ["elsewhere"]
